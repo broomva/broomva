@@ -1,16 +1,59 @@
 # Carlos D. Escobar-Valbuena
 
-**Lead AI — Databricks expert, big data for AI, and scalable production systems. Senior ML/Mechatronics Engineer**
+**AI Engineer · Engineering Lead · Production Agents & Control Systems**
 
-Building systems that span software, body, and craft. From agent runtimes to breath-hold training, the discipline is the same: define primitives, map failure modes, build recovery paths, iterate toward antifragility.
+Eight years building production systems: industrial automation and closed-loop control, big data streaming platforms, cross-border payments as co-founder and CTO of Wedi Pay, and now Chief AI Officer at [Stimulus](https://getstimulus.ai), where I lead AI and platform architecture (including supplier intake agents for the FIFA World Cup 2026).
+
+My coding agents produce most of the code now. My work sits above the code: problem framing, system architecture, verification, and the control loops that keep autonomous work reliable.
 
 <p align="center">
-  <a href="https://github.com/broomva?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-135-181717?style=flat&logo=github" alt="Repos"></a>
-  <a href="https://huggingface.co/Broomva"><img src="https://img.shields.io/badge/HuggingFace-14_Models-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="HuggingFace"></a>
+  <a href="https://github.com/broomva?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbroomva&query=%24.public_repos&label=Public%20Repos&logo=github&color=181717&style=flat" alt="Public Repos"></a>
   <a href="https://broomva.tech"><img src="https://img.shields.io/badge/broomva.tech-000?style=flat&logo=vercel&logoColor=white" alt="Website"></a>
   <a href="https://x.com/broomva_tech"><img src="https://img.shields.io/badge/@broomva__tech-000?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="https://linkedin.com/in/broomva"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/Broomva"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="HuggingFace"></a>
 </p>
+
+---
+
+### Current Focus
+
+#### Agent Workspaces & Fleet Infrastructure
+
+| Project | What it does |
+|---------|--------------|
+| [bstack](https://github.com/broomva/bstack) | Portable harness metalayer for AI-native repositories: 20 primitives, hooks, and CLI tooling across Claude Code, Codex, and Gemini CLI |
+| [skills](https://github.com/broomva/skills) | Agent skills monorepo following the `agentskills.io` spec (120+ skills across 23 categories; `npx skills add broomva/skills`) |
+| [Maestro](https://github.com/broomva/maestro) | Typed governance and orchestration metalayer for agent fleets (Rust CLI + MCP): asks, decisions, standing loops, initiatives, and flow kernels |
+| [Cuenca](https://github.com/broomva/cuenca) | Agent-native change plane (Rust CLI + MCP): isolated forks over one tailnet authority, landing changes through standard PRs |
+| [Agent Workspaces](https://github.com/broomva/agent-workspaces) | Interactive offline keynote and field guide on workspaces, knowledge graphs, skills, fleets, and leadership ([broomva.tech/agent-workspaces](https://broomva.tech/agent-workspaces)) |
+
+#### Verification, Compliance & First-Principles Simulation
+
+| Project | What it does |
+|---------|--------------|
+| [open-kyb](https://github.com/broomva/open-kyb) | Autonomous KYB compliance reviewer built on separation of duties: models read and escalate, a blind cross-family pixel witness verifies extractions, deterministic code decides, and an officer signs |
+| [zoon](https://github.com/broomva/zoon) | Social dynamics from simulated individuals with coded memory, learning, and decision timing, tested through pre-registered falsification pilots |
+| [cloud-chamber](https://github.com/broomva/cloud-chamber) | Diffusion cloud chamber simulated from physics in WebGL2 (nucleation, particle transport, droplet growth), tested against NIST and PDG reference data ([live demo](https://cloud-chamber-eight.vercel.app)) |
+
+---
+
+### Selected Earlier Work
+
+- [Life](https://github.com/broomva/life): Earlier open-source Rust Agent OS exploration (76 crates across runtime, event-sourced persistence, homeostasis, identity, and observability).
+- [harness-engineering](https://github.com/broomva/harness-engineering): Playbook for deterministic smoke, test, lint, and entropy-control gates in agent-maintained repositories.
+- [HuggingFace](https://huggingface.co/Broomva): 14 models and 7 datasets, including Spanish-to-Wayuunaiki and Nasa Yuwe translation from NLP research at Universidad de los Andes.
+
+---
+
+### Writing
+
+- [The Folklore Arrived Before the Physics](https://broomva.tech/writing/the-folklore-arrived-before-the-physics)
+- [The Benchmark Ran Out Before the Loop Did](https://broomva.tech/writing/the-benchmark-ran-out-before-the-loop-did)
+- [The Falsification Gap in Agent Infrastructure](https://broomva.tech/writing/the-falsification-gap-in-agent-infrastructure)
+- [AI Agent Repo Leaks: A Five-Layer Defense](https://broomva.tech/writing/ai-agent-repo-leaks)
+
+More notes and essays at [broomva.tech/writing](https://broomva.tech/writing) and [book.broomva.tech](https://book.broomva.tech).
 
 ---
 
@@ -19,32 +62,14 @@ Building systems that span software, body, and craft. From agent runtimes to bre
 <p align="center">
   <a href="https://github.com/broomva">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://broomva-github-stats.vercel.app/api?username=broomva&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=default&bg_color=00000000&title_color=5480C7&text_color=9A9EAB&icon_color=5480C7&ring_color=5480C7">
-      <img src="https://broomva-github-stats.vercel.app/api?username=broomva&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=default&bg_color=00000000&title_color=5480C7&text_color=414453&icon_color=5480C7&ring_color=5480C7" alt="GitHub Stats" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=broomva&hide_border=true&date_format=j%20M%5B%20Y%5D&background=00000000&ring=5480C7&fire=5480C7&currStreakLabel=5480C7&stroke=5480C7&sideLabels=9A9EAB&dates=60636F&currStreakNum=F8F8F8&sideNums=F8F8F8">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=broomva&hide_border=true&date_format=j%20M%5B%20Y%5D&background=00000000&ring=5480C7&fire=5480C7&currStreakLabel=5480C7&stroke=5480C7&sideLabels=414453&dates=686B79&currStreakNum=101321&sideNums=101321" alt="GitHub Streak" width="49%">
     </picture>
   </a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://broomva-github-stats.vercel.app/api/top-langs/?username=broomva&layout=compact&hide_border=true&langs_count=8&hide=jupyter%20notebook%2Chtml%2Ccss&bg_color=00000000&title_color=5480C7&text_color=9A9EAB">
     <img src="https://broomva-github-stats.vercel.app/api/top-langs/?username=broomva&layout=compact&hide_border=true&langs_count=8&hide=jupyter%20notebook%2Chtml%2Ccss&bg_color=00000000&title_color=5480C7&text_color=414453" alt="Top Languages" width="49%">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/broomva">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=broomva&hide_border=true&area=true&bg_color=00000000&color=9A9EAB&line=5480C7&point=5480C7&area_color=5480C7&title_color=5480C7&custom_title=Contribution%20Activity">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=broomva&hide_border=true&area=true&bg_color=00000000&color=414453&line=5480C7&point=5480C7&area_color=5480C7&title_color=5480C7&custom_title=Contribution%20Activity" alt="Contribution Graph" width="98%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/broomva">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=broomva&hide_border=true&date_format=j%20M%5B%20Y%5D&background=00000000&ring=5480C7&fire=5480C7&currStreakLabel=5480C7&stroke=5480C7&sideLabels=9A9EAB&dates=60636F&currStreakNum=F8F8F8&sideNums=F8F8F8">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=broomva&hide_border=true&date_format=j%20M%5B%20Y%5D&background=00000000&ring=5480C7&fire=5480C7&currStreakLabel=5480C7&stroke=5480C7&sideLabels=414453&dates=686B79&currStreakNum=101321&sideNums=101321" alt="GitHub Streak" width="60%">
-    </picture>
-  </a>
 </p>
 
 <p align="center">
@@ -56,76 +81,9 @@ Building systems that span software, body, and craft. From agent runtimes to bre
 
 ---
 
-### Agent OS Stack — [Life](https://github.com/broomva/life)
-
-[**Life**](https://github.com/broomva/life) is an open-source Rust runtime for autonomous agents. 10 subsystems, 62 crates, 1,077 tests. A contract-first Agent OS that treats agents as living systems:
-
-| Layer | Project | Role |
-|-------|---------|------|
-| **Runtime** | [Arcan](https://github.com/broomva/arcan) | Agent runtime — event loop, LLM providers, TUI |
-| **Persistence** | [Lago](https://github.com/broomva/lago) | Event-sourced journal, blob store, knowledge graph |
-| **Evaluation** | [Nous](https://github.com/broomva/nous) | Metacognitive quality scoring, LLM-as-judge, EGRI |
-| **Stability** | [Autonomic](https://github.com/broomva/autonomic) | Homeostasis controller — operational, cognitive, economic |
-| **Finance** | [Haima](https://github.com/broomva/haima) | x402 machine-to-machine payments, wallets, billing |
-| **Identity** | [Anima](https://github.com/broomva/anima) | Ed25519/secp256k1 keypairs, DID, belief evolution |
-| **Contract** | [aiOS](https://github.com/broomva/aiOS) | Kernel contract — types, ports, event taxonomy |
-| **Tooling** | [Praxis](https://github.com/broomva/praxis) | Sandboxed tool execution, MCP bridge |
-| **Networking** | [Spaces](https://github.com/broomva/spaces) | Distributed agent messaging on SpacetimeDB |
-| **Observability** | [Vigil](https://github.com/broomva/vigil) | OpenTelemetry tracing, GenAI semantic conventions |
-| **Orchestration** | [Symphony](https://github.com/broomva/symphony) | Dispatch and lifecycle for coding agents |
-| **Improvement** | [Autoany](https://github.com/broomva/autoany) | Evaluator-Governed Recursive Improvement (EGRI) |
-| **Governance** | [Control Kernel](https://github.com/broomva/agentic-control-kernel) | Safety shields, setpoints, multi-rate control loops |
-
-**Core law:** Agent freedom ≤ evaluator reliability.
-
----
-
-### Web & Applications
-
-- [**broomva.tech**](https://broomva.tech) — Personal site, AI-native chat, and writing
-- [**chatOS**](https://github.com/broomva/chatOS) — AI chat app (Next.js 16, AI SDK v6, Better Auth, Drizzle)
-- [**Symphony Forge**](https://github.com/broomva/symphony-forge) — CLI scaffolder with composable control metalayer
-- [**Mission Control**](https://github.com/broomva/mission-control) — Tauri desktop app for multi-project agent orchestration
-- [**Arcan Glass**](https://github.com/broomva/arcan-glass) — Dark-first glass design language for web
-
----
-
-### Building Philosophy
-
-```
-1. Define the primitive layer — find irreducible components
-2. Map failure modes — know where it breaks
-3. Build recovery paths — design for when it breaks
-4. Iterate toward antifragility — get stronger from stress
-5. Make it repeatable — future-self and others can run it
-6. Optimize for compounding — will this matter in 10 years?
-```
-
----
-
-### Writing
-
-- **"Autonomous Repos Are Control Systems"** — The repository is the control surface for autonomous development
-- **"Harness Over Prompting"** — Prompt quality matters, but harness quality keeps agent outputs reliable at scale
-- **"Autonomy Is Governance"** — The autonomy you can grant an agent is proportional to governance quality
-
-Read more at [broomva.tech](https://broomva.tech) · [book.broomva.tech](https://book.broomva.tech)
-
----
-
-### Background
-
-Mechatronics engineering → industrial automation (PLCs, oil & gas) → data engineering → **Databricks & big data for AI** → ML engineering → **scalable production systems & agent-native infrastructure**. Colombian. Freediver. Systems thinker.
-
-Currently AI Lead at [Stimulus](https://console.getstimulus.ai)
-
-14 models and 7 datasets on [HuggingFace](https://huggingface.co/Broomva), including Spanish-to-indigenous-language translation (Wayuunaiki, Nasa Yuwe).
-
----
-
 ### Stack
 
-`Rust` · `TypeScript` · `Python` · `Databricks` · `Spark` · `Next.js` · `Tauri` · `Tailwind` · `Bun` · `Biome` · `Drizzle` · `OpenTelemetry`
+`Rust` · `TypeScript` · `Python` · `Next.js` · `Bun` · `Biome` · `Postgres` · `Databricks` · `Spark` · `MCP` · `OpenTelemetry`
 
 ---
 
