@@ -7,7 +7,7 @@ Eight years building production systems: industrial automation and closed-loop c
 My coding agents produce most of the code now. My work sits above the code: problem framing, system architecture, verification, and the control loops that keep autonomous work reliable.
 
 <p align="center">
-  <a href="https://github.com/broomva?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbroomva&query=%24.public_repos&label=Public%20Repos&logo=github&color=181717&style=flat" alt="Public Repos"></a>
+  <a href="https://github.com/broomva?tab=repositories&type=public"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/broomva/broomva/main/public-repos.json&logo=github&style=flat" alt="Public Repos"></a>
   <a href="https://broomva.tech"><img src="https://img.shields.io/badge/broomva.tech-000?style=flat&logo=vercel&logoColor=white" alt="Website"></a>
   <a href="https://x.com/broomva_tech"><img src="https://img.shields.io/badge/@broomva__tech-000?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="https://linkedin.com/in/broomva"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>

@@ -173,6 +173,18 @@ function generateSVG(years, theme) {
 </svg>`;
 }
 
+async function fetchPublicRepoCount() {
+  const res = await fetch(`https://api.github.com/users/${USERNAME}`, {
+    headers: {
+      Authorization: `bearer ${TOKEN}`,
+      Accept: "application/vnd.github+json",
+    },
+  });
+  if (!res.ok) throw new Error(`GitHub user API error: ${res.status}`);
+  const user = await res.json();
+  return user.public_repos;
+}
+
 async function main() {
   console.log("Fetching contribution data...");
   const years = await getAllYears();
@@ -185,6 +197,16 @@ async function main() {
     fs.writeFileSync(`contributions-${theme}.svg`, svg);
     console.log(`Generated contributions-${theme}.svg`);
   }
+
+  const publicRepos = await fetchPublicRepoCount();
+  const badge = {
+    schemaVersion: 1,
+    label: "Public Repos",
+    message: String(publicRepos),
+    color: "181717",
+  };
+  fs.writeFileSync("public-repos.json", `${JSON.stringify(badge, null, 2)}\n`);
+  console.log(`Generated public-repos.json (${publicRepos})`);
 }
 
 main().catch((e) => {
