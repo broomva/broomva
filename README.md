@@ -4,7 +4,7 @@
 
 Eight years building production systems: industrial automation and closed-loop control, big data streaming platforms, cross-border payments as co-founder and CTO of Wedi Pay, and now Chief AI Officer at [Stimulus](https://getstimulus.ai), where I lead AI and platform architecture (including supplier intake agents for the FIFA World Cup 2026).
 
-My coding agents produce most of the code now. My work sits above the code: problem framing, system architecture, verification, and the control loops that keep autonomous work reliable.
+My coding agents write all of the code now. My work sits above the code: problem framing, system architecture, verification, and the control loops that keep autonomous work reliable.
 
 <p align="center">
   <a href="https://github.com/broomva?tab=repositories&type=public"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/broomva/broomva/main/public-repos.json&logo=github&style=flat" alt="Public Repos"></a>
