@@ -2,7 +2,7 @@
   <rect width="900" height="400" fill="white" rx="12"/>
 
   <text x="450" y="28" text-anchor="middle" fill="#111827" font-size="16" font-weight="700" font-family="system-ui, -apple-system, sans-serif">
-    Contributions Since 2018 — 14,288 total · 12,152 commits · 2,083 PRs
+    Contributions Since 2018 — 14,356 total · 12,216 commits · 2,087 PRs
   </text>
 
   <line x1="65" y1="340" x2="870" y2="340" stroke="#e5e7eb" stroke-width="1"/>
@@ -12,56 +12,56 @@
   <line x1="65" y1="108" x2="870" y2="108" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="65" y1="50" x2="870" y2="50" stroke="#e5e7eb" stroke-width="1"/>
   <text x="55" y="344" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">0</text>
-  <text x="55" y="286" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">2,500</text>
-  <text x="55" y="228" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">5,000</text>
-  <text x="55" y="170" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">7,500</text>
-  <text x="55" y="112" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">10,000</text>
-  <text x="55" y="54" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">12,500</text>
+  <text x="55" y="286" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">2,600</text>
+  <text x="55" y="228" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">5,200</text>
+  <text x="55" y="170" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">7,800</text>
+  <text x="55" y="112" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">10,400</text>
+  <text x="55" y="54" text-anchor="end" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">13,000</text>
 
-  <polygon points="65,340 65,339.652 165.625,339.9304 266.25,336.868 366.875,339.9072 467.5,339.9768 568.125,329.6296 668.75,330.72 769.375,320.8368 870,50.99759999999998 870,340" fill="rgba(139,92,246,0.1)"/>
-  <polyline points="65,339.652 165.625,339.9304 266.25,336.868 366.875,339.9072 467.5,339.9768 568.125,329.6296 668.75,330.72 769.375,320.8368 870,50.99759999999998" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="65,340 65,339.6653846153846 165.625,339.9330769230769 266.25,336.98846153846154 366.875,339.91076923076923 467.5,339.9776923076923 568.125,330.02846153846156 668.75,331.0769230769231 769.375,321.57384615384615 870,60.59615384615387 870,340" fill="rgba(139,92,246,0.1)"/>
+  <polyline points="65,339.6653846153846 165.625,339.9330769230769 266.25,336.98846153846154 366.875,339.91076923076923 467.5,339.9776923076923 568.125,330.02846153846156 668.75,331.0769230769231 769.375,321.57384615384615 870,60.59615384615387" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linejoin="round"/>
 
-  <polygon points="65,340 65,339.6752 165.625,339.9304 266.25,336.868 366.875,339.9072 467.5,340 568.125,329.908 668.75,330.952 769.375,320.86 870,99.9728 870,340" fill="rgba(37,99,235,0.12)"/>
-  <polyline points="65,339.6752 165.625,339.9304 266.25,336.868 366.875,339.9072 467.5,340 568.125,329.908 668.75,330.952 769.375,320.86 870,99.9728" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="65,340 65,339.6876923076923 165.625,339.9330769230769 266.25,336.98846153846154 366.875,339.91076923076923 467.5,340 568.125,330.29615384615386 668.75,331.3 769.375,321.59615384615387 870,107.77692307692308 870,340" fill="rgba(37,99,235,0.12)"/>
+  <polyline points="65,339.6876923076923 165.625,339.9330769230769 266.25,336.98846153846154 366.875,339.91076923076923 467.5,340 568.125,330.29615384615386 668.75,331.3 769.375,321.59615384615387 870,107.77692307692308" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
 
-  <polyline points="65,340 165.625,340 266.25,340 366.875,340 467.5,339.9768 568.125,339.9072 668.75,339.8608 769.375,339.9768 870,291.9528" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,3" stroke-linejoin="round"/>
+  <polyline points="65,340 165.625,340 266.25,340 366.875,340 467.5,339.9776923076923 568.125,339.91076923076923 668.75,339.86615384615385 769.375,339.9776923076923 870,293.71153846153845" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,3" stroke-linejoin="round"/>
 
-  <circle cx="65" cy="339.652" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="65" y="327.652" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">15</text>
-  <circle cx="165.625" cy="339.9304" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="165.625" y="327.9304" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">3</text>
-  <circle cx="266.25" cy="336.868" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="266.25" y="324.868" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">135</text>
-  <circle cx="366.875" cy="339.9072" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="366.875" y="327.9072" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">4</text>
-  <circle cx="467.5" cy="339.9768" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="467.5" y="327.9768" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">1</text>
-  <circle cx="568.125" cy="329.6296" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="568.125" y="317.6296" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">447</text>
-  <circle cx="668.75" cy="330.72" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="668.75" y="318.72" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">400</text>
-  <circle cx="769.375" cy="320.8368" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="769.375" y="308.8368" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">826</text>
-  <circle cx="870" cy="50.99759999999998" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
-     <text x="870" y="38.99759999999998" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">12,457</text>
-  <circle cx="65" cy="339.6752" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="65" y="327.6752" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">14</text>
-  <circle cx="165.625" cy="339.9304" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="165.625" y="327.9304" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">3</text>
-  <circle cx="266.25" cy="336.868" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="266.25" y="324.868" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">135</text>
-  <circle cx="366.875" cy="339.9072" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="366.875" y="327.9072" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">4</text>
+  <circle cx="65" cy="339.6653846153846" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="65" y="327.6653846153846" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">15</text>
+  <circle cx="165.625" cy="339.9330769230769" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="165.625" y="327.9330769230769" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">3</text>
+  <circle cx="266.25" cy="336.98846153846154" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="266.25" y="324.98846153846154" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">135</text>
+  <circle cx="366.875" cy="339.91076923076923" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="366.875" y="327.91076923076923" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">4</text>
+  <circle cx="467.5" cy="339.9776923076923" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="467.5" y="327.9776923076923" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">1</text>
+  <circle cx="568.125" cy="330.02846153846156" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="568.125" y="318.02846153846156" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">447</text>
+  <circle cx="668.75" cy="331.0769230769231" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="668.75" y="319.0769230769231" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">400</text>
+  <circle cx="769.375" cy="321.57384615384615" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="769.375" y="309.57384615384615" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">826</text>
+  <circle cx="870" cy="60.59615384615387" r="4" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+     <text x="870" y="48.59615384615387" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">12,525</text>
+  <circle cx="65" cy="339.6876923076923" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="65" y="327.6876923076923" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">14</text>
+  <circle cx="165.625" cy="339.9330769230769" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="165.625" y="327.9330769230769" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">3</text>
+  <circle cx="266.25" cy="336.98846153846154" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="266.25" y="324.98846153846154" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">135</text>
+  <circle cx="366.875" cy="339.91076923076923" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="366.875" y="327.91076923076923" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">4</text>
   <circle cx="467.5" cy="340" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
      <text x="467.5" y="328" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">0</text>
-  <circle cx="568.125" cy="329.908" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="568.125" y="317.908" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">435</text>
-  <circle cx="668.75" cy="330.952" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="668.75" y="318.952" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">390</text>
-  <circle cx="769.375" cy="320.86" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="769.375" y="308.86" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">825</text>
-  <circle cx="870" cy="99.9728" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
-     <text x="870" y="87.9728" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">10,346</text>
+  <circle cx="568.125" cy="330.29615384615386" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="568.125" y="318.29615384615386" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">435</text>
+  <circle cx="668.75" cy="331.3" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="668.75" y="319.3" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">390</text>
+  <circle cx="769.375" cy="321.59615384615387" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="769.375" y="309.59615384615387" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">825</text>
+  <circle cx="870" cy="107.77692307692308" r="4" fill="#2563eb" stroke="white" stroke-width="2"/>
+     <text x="870" y="95.77692307692308" text-anchor="middle" fill="#2563eb" font-size="11" font-weight="600" font-family="system-ui, -apple-system, sans-serif">10,410</text>
 
   <text x="65" y="365" text-anchor="middle" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">2018</text>
   <text x="165.625" y="365" text-anchor="middle" fill="#6b7280" font-size="12" font-family="system-ui, -apple-system, sans-serif">2019</text>
